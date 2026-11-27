@@ -44,6 +44,13 @@
       <Objects/>
     </Package>
   </Packages>
+  <Packages Name="vabs">
+    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
+             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
+             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
+      <Objects/>
+    </Package>
+  </Packages>
   <Packages Name="rtcmix~">
     <Package ID="cnRjbWl4fl8wLjRfMjAxNS0wNi0xNyAyMDoyODo0Nl9qd21hdHRoeXM="
              Author="jwmatthys" Timestamp="2015-06-17 20:28:46" Description="rtcmix~-v0.4-(Linux-armv6-32)-externals.tar.gz"
@@ -242,13 +249,6 @@
       <Objects>
         <Object Name="martha~"/>
       </Objects>
-    </Package>
-  </Packages>
-  <Packages Name="vabs">
-    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
-             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
-             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
-      <Objects/>
     </Package>
   </Packages>
   <Packages Name="jmmmp">

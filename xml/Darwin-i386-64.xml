@@ -21,6 +21,13 @@
       </Objects>
     </Package>
   </Packages>
+  <Packages Name="vabs">
+    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
+             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
+             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
+      <Objects/>
+    </Package>
+  </Packages>
   <Packages Name="kiosk-plugin">
     <Package ID="a2lvc2stcGx1Z2luXzAuNV8yMDI2LTA4LTI4IDE2OjIxOjExX2llbWJvdA=="
              Author="iembot" Timestamp="2026-08-28 16:21:11" Description="kiosk-plugin[v0.5].dek"
@@ -59,13 +66,6 @@
       <Objects>
         <Object Name="martha~"/>
       </Objects>
-    </Package>
-  </Packages>
-  <Packages Name="vabs">
-    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
-             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
-             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
-      <Objects/>
     </Package>
   </Packages>
   <Packages Name="jmmmp">

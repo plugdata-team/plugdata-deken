@@ -24,6 +24,13 @@
       <Objects/>
     </Package>
   </Packages>
+  <Packages Name="vabs">
+    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
+             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
+             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
+      <Objects/>
+    </Package>
+  </Packages>
   <Packages Name="log">
     <Package ID="bG9nXzAtMGV4dGVuZGVkXzIwMTUtMTItMTAgMTQ6MjU6NTFfem1vZWxuaWc="
              Author="zmoelnig" Timestamp="2015-12-10 14:25:51" Description="log-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
@@ -56,13 +63,6 @@
     <Package ID="aWVtbmV0XzAtMGV4dGVuZGVkXzIwMTUtMTItMTAgMTQ6MjM6NTJfem1vZWxuaWc="
              Author="zmoelnig" Timestamp="2015-12-10 14:23:52" Description="iemnet-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
              Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/iemnet/0-0extended/iemnet-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
-      <Objects/>
-    </Package>
-  </Packages>
-  <Packages Name="iemmatrix">
-    <Package ID="aWVtbWF0cml4XzAtMGV4dGVuZGVkXzIwMTUtMTItMTAgMTQ6MjM6MzVfem1vZWxuaWc="
-             Author="zmoelnig" Timestamp="2015-12-10 14:23:35" Description="iemmatrix-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
-             Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/iemmatrix/0-0extended/iemmatrix-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
       <Objects/>
     </Package>
   </Packages>
@@ -187,13 +187,6 @@
     <Package ID="aWVtX2FtYmlfMC0wZXh0ZW5kZWRfMjAxNS0xMi0xMCAxNDoyMTozNF96bW9lbG5pZw=="
              Author="zmoelnig" Timestamp="2015-12-10 14:21:34" Description="iem_ambi-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
              Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/iem_ambi/0-0extended/iem_ambi-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
-      <Objects/>
-    </Package>
-  </Packages>
-  <Packages Name="vabs">
-    <Package ID="dmFic18wLjFfMjAxNi0wMy0xMCAxOTozNDo0OV9hbmdlbGZhcmFsZG8="
-             Author="angelfaraldo" Timestamp="2016-03-10 19:34:49" Description="vabs-v0.1--externals.zip"
-             Version="0.1" URL="https://puredata.info/downloads/vabs/releases/0.1/vabs-v0.1--externals.zip">
       <Objects/>
     </Package>
   </Packages>
@@ -5308,6 +5301,20 @@
       <Objects/>
     </Package>
   </Packages>
+  <Packages Name="vanilla">
+    <Package ID="dmFuaWxsYV8wLTBleHRlbmRlZF8yMDE1LTEyLTEwIDE0OjM1OjExX3ptb2Vsbmln"
+             Author="zmoelnig" Timestamp="2015-12-10 14:35:11" Description="vanilla-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
+             Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/vanilla/0-0extended/vanilla-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
+      <Objects/>
+    </Package>
+  </Packages>
+  <Packages Name="iemmatrix">
+    <Package ID="aWVtbWF0cml4XzAtMGV4dGVuZGVkXzIwMTUtMTItMTAgMTQ6MjM6MzVfem1vZWxuaWc="
+             Author="zmoelnig" Timestamp="2015-12-10 14:23:35" Description="iemmatrix-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
+             Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/iemmatrix/0-0extended/iemmatrix-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
+      <Objects/>
+    </Package>
+  </Packages>
   <Packages Name="tclprompt-plugin">
     <Package ID="dGNscHJvbXB0LXBsdWdpbl8wLjRfMjAyNi0wOS0yMiAxMjoxMDo1OF9pZW1ib3Q="
              Author="iembot" Timestamp="2026-09-22 12:10:58" Description="tclprompt-plugin[v0.4].dek"
@@ -5377,13 +5384,6 @@
         <Object Name="codenumber2utf8"/>
         <Object Name="utf82codenumber"/>
       </Objects>
-    </Package>
-  </Packages>
-  <Packages Name="vanilla">
-    <Package ID="dmFuaWxsYV8wLTBleHRlbmRlZF8yMDE1LTEyLTEwIDE0OjM1OjExX3ptb2Vsbmln"
-             Author="zmoelnig" Timestamp="2015-12-10 14:35:11" Description="vanilla-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz"
-             Version="0-0extended" URL="https://puredata.info/Members/zmoelnig/software/vanilla/0-0extended/vanilla-v0-0extended-(Darwin-i386-32)(Darwin-PowerPC-32)(Darwin-x86_64-32)-externals.tar.gz">
-      <Objects/>
     </Package>
   </Packages>
 </Darwin-ppc-32>
