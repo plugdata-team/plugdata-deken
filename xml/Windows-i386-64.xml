@@ -3743,6 +3743,13 @@
       </Objects>
     </Package>
   </Packages>
+  <Packages Name="wfs~">
+    <Package ID="d2Zzfl8wLjNfMjAyNi0xMS0yOCAyMjo1OToxMF90aG9tYXM=" Author="thomas"
+             Timestamp="2026-11-28 22:59:10" Description="wfs~[v0.3].dek"
+             Version="0.3" URL="https://puredata.info/Members/thomas/software/wfs~/0.3/wfs~[v0.3].dek">
+      <Objects/>
+    </Package>
+  </Packages>
   <Packages Name="testtools">
     <Package ID="dGVzdHRvb2xzXzAuMC5leHRlbmRlZF8yMDE1LTA4LTA3IDE0OjE4OjI5X2NocjE1bQ=="
              Author="chr15m" Timestamp="2015-08-07 14:18:29" Description="testtools-v0.0.extended--externals.zip"
