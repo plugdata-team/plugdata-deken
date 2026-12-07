@@ -969,6 +969,192 @@
     </Package>
   </Packages>
   <Packages Name="xlab">
+    <Package ID="eGxhYl8wLjIuMF8yMDI2LTEyLTA2IDE1OjU2OjA4X2NoYXJsZXNuZWltb2c="
+             Author="charlesneimog" Timestamp="2026-12-06 15:56:08" Description="xlab[v0.2.0](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Windows-amd64-32)(Sources).dek"
+             Version="0.2.0" URL="https://puredata.info/Members/charlesneimog/software/xlab/0.2.0/xlab[v0.2.0](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Windows-amd64-32)(Sources).dek">
+      <Objects>
+        <Object Name="bhack"/>
+        <Object Name="bhack.bpf"/>
+        <Object Name="bhack.chord-seq"/>
+        <Object Name="bhack.collect"/>
+        <Object Name="bhack.define"/>
+        <Object Name="bhack.depth"/>
+        <Object Name="bhack.filter"/>
+        <Object Name="bhack.iterate"/>
+        <Object Name="bhack.length"/>
+        <Object Name="bhack.mton"/>
+        <Object Name="bhack.musicxml"/>
+        <Object Name="bhack.note"/>
+        <Object Name="bhack.nth"/>
+        <Object Name="bhack.ntom"/>
+        <Object Name="bhack.op"/>
+        <Object Name="bhack.print"/>
+        <Object Name="bhack.rhythmtree"/>
+        <Object Name="bhack.set"/>
+        <Object Name="bhack.topd"/>
+        <Object Name="bhack.voice"/>
+        <Object Name="bhack.voicebuilder"/>
+        <Object Name="bhack.xml2scofo"/>
+        <Object Name="bhack.zip"/>
+        <Object Name="dddd.load"/>
+        <Object Name="dddd.save"/>
+        <Object Name="l.orchidea"/>
+        <Object Name="mteq~"/>
+        <Object Name="openmusic"/>
+        <Object Name="py.convertion"/>
+        <Object Name="py.game"/>
+        <Object Name="py.loop"/>
+        <Object Name="py.math"/>
+        <Object Name="py.o.train"/>
+        <Object Name="py.pip"/>
+        <Object Name="py.score"/>
+        <Object Name="py.utils"/>
+        <Object Name="py.vispy"/>
+        <Object Name="py4pd"/>
+        <Object Name="pymetro"/>
+        <Object Name="pytest"/>
+        <Object Name="pytest~"/>
+        <Object Name="u.attr.filter"/>
+        <Object Name="u.attr.get"/>
+        <Object Name="u.children.get"/>
+        <Object Name="u.children.play"/>
+        <Object Name="u.object.dump"/>
+        <Object Name="u.object.print"/>
+        <Object Name="u.path.play"/>
+        <Object Name="u.svg.read"/>
+        <Object Name="upic"/>
+        <Object Name="vb.freezer~"/>
+        <Object Name="x.ambi~"/>
+        <Object Name="x.array.rotate"/>
+        <Object Name="x.array.sum"/>
+        <Object Name="x.autofit"/>
+        <Object Name="x.besseldrum~"/>
+        <Object Name="x.clarinet~"/>
+        <Object Name="x.click~"/>
+        <Object Name="x.conv~"/>
+        <Object Name="x.cpuuse"/>
+        <Object Name="x.curve~"/>
+        <Object Name="x.cut"/>
+        <Object Name="x.darray"/>
+        <Object Name="x.dddd.editor"/>
+        <Object Name="x.dddd2loris"/>
+        <Object Name="x.denoise~"/>
+        <Object Name="x.depth~"/>
+        <Object Name="x.docs.files"/>
+        <Object Name="x.docs.header"/>
+        <Object Name="x.docs.inlets"/>
+        <Object Name="x.docs.methods"/>
+        <Object Name="x.docs.object"/>
+        <Object Name="x.docs.outlets"/>
+        <Object Name="x.docs.references"/>
+        <Object Name="x.docs.seealso"/>
+        <Object Name="x.docs.status"/>
+        <Object Name="x.docs.step"/>
+        <Object Name="x.docs.technical"/>
+        <Object Name="x.dragonfly~"/>
+        <Object Name="x.elements~"/>
+        <Object Name="x.entropy"/>
+        <Object Name="x.entropy~"/>
+        <Object Name="x.euclidean"/>
+        <Object Name="x.euclidean~"/>
+        <Object Name="x.filelist"/>
+        <Object Name="x.gizmo~"/>
+        <Object Name="x.glass~"/>
+        <Object Name="x.grainer~"/>
+        <Object Name="x.granulator"/>
+        <Object Name="x.graph"/>
+        <Object Name="x.gui.dac"/>
+        <Object Name="x.gui.dslider"/>
+        <Object Name="x.gui.granulator"/>
+        <Object Name="x.gui.keyboard"/>
+        <Object Name="x.gui.onnxplot"/>
+        <Object Name="x.gui.plot"/>
+        <Object Name="x.infinite.record~"/>
+        <Object Name="x.ji"/>
+        <Object Name="x.ji.arith-mean"/>
+        <Object Name="x.ji.arith-mean-sob"/>
+        <Object Name="x.ji.change-notes"/>
+        <Object Name="x.ji.chord-inverse"/>
+        <Object Name="x.ji.cpstoidentity"/>
+        <Object Name="x.ji.cpstoratio"/>
+        <Object Name="x.ji.diamond"/>
+        <Object Name="x.ji.diamond-identity"/>
+        <Object Name="x.ji.eikosany"/>
+        <Object Name="x.ji.eikosany-connections"/>
+        <Object Name="x.ji.eikosany-draw"/>
+        <Object Name="x.ji.eikosany-tetrads"/>
+        <Object Name="x.ji.eikosany-triads"/>
+        <Object Name="x.ji.filter-ac-inst"/>
+        <Object Name="x.ji.hexany"/>
+        <Object Name="x.ji.hexany-connections"/>
+        <Object Name="x.ji.hexany-triads"/>
+        <Object Name="x.ji.interval-sob"/>
+        <Object Name="x.ji.johnston-sob"/>
+        <Object Name="x.ji.mk-temperament"/>
+        <Object Name="x.ji.modulation-notes"/>
+        <Object Name="x.ji.modulation-notes-fund"/>
+        <Object Name="x.ji.mos"/>
+        <Object Name="x.ji.mos-check"/>
+        <Object Name="x.ji.mos-complementary"/>
+        <Object Name="x.ji.mos-verify"/>
+        <Object Name="x.ji.prime-decomposition"/>
+        <Object Name="x.ji.range-change-notes"/>
+        <Object Name="x.ji.range-reduce"/>
+        <Object Name="x.ji.rt-octave"/>
+        <Object Name="x.ji.rtom"/>
+        <Object Name="x.ji.rttom"/>
+        <Object Name="x.keyboard"/>
+        <Object Name="x.kl"/>
+        <Object Name="x.kl~"/>
+        <Object Name="x.lfreeze~"/>
+        <Object Name="x.loris.analyzer"/>
+        <Object Name="x.loris.dilate"/>
+        <Object Name="x.loris.partials"/>
+        <Object Name="x.loris.synth~"/>
+        <Object Name="x.loris2dddd"/>
+        <Object Name="x.lufs~"/>
+        <Object Name="x.markers"/>
+        <Object Name="x.mar~"/>
+        <Object Name="x.mask~"/>
+        <Object Name="x.meter~"/>
+        <Object Name="x.msgafter"/>
+        <Object Name="x.muse~"/>
+        <Object Name="x.musicxml"/>
+        <Object Name="x.onsetsds~"/>
+        <Object Name="x.play~"/>
+        <Object Name="x.pv~"/>
+        <Object Name="x.rain~"/>
+        <Object Name="x.record~"/>
+        <Object Name="x.renyi"/>
+        <Object Name="x.renyi~"/>
+        <Object Name="x.resonance~"/>
+        <Object Name="x.rev.cloudseed~"/>
+        <Object Name="x.rev.fdn~"/>
+        <Object Name="x.rev.gverb~"/>
+        <Object Name="x.rev.supermassive~"/>
+        <Object Name="x.rev.zita~"/>
+        <Object Name="x.rhythm"/>
+        <Object Name="x.rings~"/>
+        <Object Name="x.rperlin"/>
+        <Object Name="x.scala"/>
+        <Object Name="x.set.ariza"/>
+        <Object Name="x.set.complement"/>
+        <Object Name="x.set.decompose"/>
+        <Object Name="x.set.intersection"/>
+        <Object Name="x.set.intersection-l"/>
+        <Object Name="x.set.limite"/>
+        <Object Name="x.set.list"/>
+        <Object Name="x.set.symmetry-perfil"/>
+        <Object Name="x.set.union"/>
+        <Object Name="x.set.union-l"/>
+        <Object Name="x.sieve"/>
+        <Object Name="x.switch.control~"/>
+        <Object Name="x.tsf~"/>
+        <Object Name="x.xml2scofo"/>
+        <Object Name="x.yin~"/>
+        <Object Name="xlab"/>
+      </Objects>
+    </Package>
     <Package ID="eGxhYl8wLjEuN18yMDI2LTExLTI3IDE2OjAxOjE1X2NoYXJsZXNuZWltb2c="
              Author="charlesneimog" Timestamp="2026-11-27 16:01:15" Description="xlab[v0.1.7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Windows-amd64-32)(Sources).dek"
              Version="0.1.7" URL="https://puredata.info/Members/charlesneimog/software/xlab/0.1.7/xlab[v0.1.7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Windows-amd64-32)(Sources).dek">
@@ -23376,6 +23562,13 @@
     </Package>
   </Packages>
   <Packages Name="tapmatrix~">
+    <Package ID="dGFwbWF0cml4fl8wLjdfMjAyNi0xMi0wNiAwMTowMzozMF90aG9tYXM="
+             Author="thomas" Timestamp="2026-12-06 01:03:30" Description="tapmatrix~[v0.7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-amd64-64)(Linux-arm64-32)(Linux-arm64-64)(Linux-armv7-32)(Linux-armv7-64)(Windows-amd64-32)(Windows-i386-32).dek"
+             Version="0.7" URL="https://puredata.info/Members/thomas/software/tapmatrix~/0.7/tapmatrix~[v0.7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-amd64-64)(Linux-arm64-32)(Linux-arm64-64)(Linux-armv7-32)(Linux-armv7-64)(Windows-amd64-32)(Windows-i386-32).dek">
+      <Objects>
+        <Object Name="tapmatrix~"/>
+      </Objects>
+    </Package>
     <Package ID="dGFwbWF0cml4fl8wLjZfMjAyNi0xMS0yNyAyMzoyMjoyM190aG9tYXM="
              Author="thomas" Timestamp="2026-11-27 23:22:23" Description="tapmatrix~[v0.6](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-amd64-64)(Linux-arm64-32)(Linux-arm64-64)(Linux-armv7-32)(Linux-armv7-64)(Windows-amd64-32)(Windows-i386-32).dek"
              Version="0.6" URL="https://puredata.info/Members/thomas/software/tapmatrix~/0.6/tapmatrix~[v0.6](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-amd64-64)(Linux-arm64-32)(Linux-arm64-64)(Linux-armv7-32)(Linux-armv7-64)(Windows-amd64-32)(Windows-i386-32).dek">
