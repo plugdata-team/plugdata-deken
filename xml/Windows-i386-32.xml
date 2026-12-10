@@ -4876,9 +4876,9 @@
     </Package>
   </Packages>
   <Packages Name="Gem">
-    <Package ID="R2VtXzAuOTUuMH5zbmFwc2hvdF8yMDI2LTA5LTAzIDA5OjMyOjEyX2llbWJvdA=="
-             Author="iembot" Timestamp="2026-09-03 09:32:12" Description="Gem[v0.95.0~snapshot](Windows-amd64-64)(Windows-i386-32).dek"
-             Version="0.95.0~snapshot" URL="https://puredata.info/Members/iembot/software/Gem/0.95.0~snapshot/Gem[v0.95.0~snapshot](Windows-amd64-64)(Windows-i386-32).dek">
+    <Package ID="R2VtXzAuOTUuMH5zbmFwc2hvdF8yMDI2LTEyLTA5IDE4OjM5OjQ2X2llbWJvdA=="
+             Author="iembot" Timestamp="2026-12-09 18:39:46" Description="Gem[v0.95.0~snapshot](Windows-amd64-32)(Windows-amd64-64)(Windows-i386-32).dek"
+             Version="0.95.0~snapshot" URL="https://puredata.info/Members/iembot/software/Gem/0.95.0~snapshot/Gem[v0.95.0~snapshot](Windows-amd64-32)(Windows-amd64-64)(Windows-i386-32).dek">
       <Objects>
         <Object Name="_textbbox"/>
         <Object Name="accumrotate"/>
@@ -5122,9 +5122,9 @@
         <Object Name="yuv2rgb"/>
       </Objects>
     </Package>
-    <Package ID="R2VtXzAuOTUuMH5zbmFwc2hvdF8yMDI2LTA5LTAyIDE1OjExOjI4X2llbWJvdA=="
-             Author="iembot" Timestamp="2026-09-02 15:11:28" Description="Gem[v0.95.0~snapshot](Windows-amd64-32)(Windows-amd64-64)(Windows-i386-32).dek"
-             Version="0.95.0~snapshot" URL="https://puredata.info/Members/iembot/software/Gem/0.95.0~snapshot/Gem[v0.95.0~snapshot](Windows-amd64-32)(Windows-amd64-64)(Windows-i386-32).dek">
+    <Package ID="R2VtXzAuOTUuMH5zbmFwc2hvdF8yMDI2LTA5LTAzIDA5OjMyOjEyX2llbWJvdA=="
+             Author="iembot" Timestamp="2026-09-03 09:32:12" Description="Gem[v0.95.0~snapshot](Windows-amd64-64)(Windows-i386-32).dek"
+             Version="0.95.0~snapshot" URL="https://puredata.info/Members/iembot/software/Gem/0.95.0~snapshot/Gem[v0.95.0~snapshot](Windows-amd64-64)(Windows-i386-32).dek">
       <Objects>
         <Object Name="_textbbox"/>
         <Object Name="accumrotate"/>
