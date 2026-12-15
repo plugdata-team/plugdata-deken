@@ -5,4 +5,4 @@ This repo automatically creates an XML representation for the available packages
 
 This repo generates both an XML and binary representation, one to be humanly readable and one that is more compressed.
 
-Check the "updater" branch to view the source code of the script!
+Check the default branch to view the source code of the script (`update.py`).
