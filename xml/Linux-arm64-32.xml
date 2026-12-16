@@ -1813,6 +1813,17 @@
       <Objects/>
     </Package>
   </Packages>
+  <Packages Name="b4Lib">
+    <Package ID="YjRMaWJfMC4xLjBfMjAyNi0xMi0xNSAyMzoyODowMF9IZXJyU3RlaW5lcg=="
+             Author="HerrSteiner" Timestamp="2026-12-15 23:28:00" Description="b4Lib[v0.1.0](Linux-arm64-32).dek"
+             Version="0.1.0" URL="https://puredata.info/Members/HerrSteiner/software/b4Lib/0.1.0/b4Lib[v0.1.0](Linux-arm64-32).dek">
+      <Objects>
+        <Object Name="midiclock"/>
+        <Object Name="rhythm"/>
+        <Object Name="textmorph"/>
+      </Objects>
+    </Package>
+  </Packages>
   <Packages Name="bela">
     <Package ID="YmVsYV8wLTIwMjYwMjE2XzIwMjYtMDItMTYgMTc6Mjc6MzRfZ2l1bGlvbW9ybw=="
              Author="giuliomoro" Timestamp="2026-02-16 17:27:34" Description="bela[v0-20260216].dek"
@@ -5277,9 +5288,9 @@
     </Package>
   </Packages>
   <Packages Name="else">
-    <Package ID="ZWxzZV8xLjAtMH5yYzE1LXByZXZpZXc0XzIwMjYtMTItMTUgMTY6MDg6NTdfcG9ycmVz"
-             Author="porres" Timestamp="2026-12-15 16:08:57" Description="else[v1.0-0_rc15-preview4](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek"
-             Version="1.0-0~rc15-preview4" URL="https://puredata.info/Members/porres/software/else/1.0-0_rc15-preview4/else[v1.0-0_rc15-preview4](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek">
+    <Package ID="ZWxzZV8xLjAtMH5yYzE1LXByZXZpZXc1XzIwMjYtMTItMTYgMDM6NTc6MDVfcG9ycmVz"
+             Author="porres" Timestamp="2026-12-16 03:57:05" Description="else[v1.0-0_rc15-preview5](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek"
+             Version="1.0-0~rc15-preview5" URL="https://puredata.info/Members/porres/software/else/1.0-0_rc15-preview5/else[v1.0-0_rc15-preview5](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek">
       <Objects>
         <Object Name="above"/>
         <Object Name="above~"/>
@@ -5735,7 +5746,6 @@
         <Object Name="power~"/>
         <Object Name="presets"/>
         <Object Name="presets.m"/>
-        <Object Name="properties"/>
         <Object Name="ptouch.in"/>
         <Object Name="ptouch.out"/>
         <Object Name="pulse"/>

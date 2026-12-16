@@ -1821,6 +1821,17 @@
       <Objects/>
     </Package>
   </Packages>
+  <Packages Name="b4Lib">
+    <Package ID="YjRMaWJfMC4xLjBfMjAyNi0xMi0xNSAyMzoyODoxM19IZXJyU3RlaW5lcg=="
+             Author="HerrSteiner" Timestamp="2026-12-15 23:28:13" Description="b4Lib[v0.1.0](Linux-armv7-32).dek"
+             Version="0.1.0" URL="https://puredata.info/Members/HerrSteiner/software/b4Lib/0.1.0/b4Lib[v0.1.0](Linux-armv7-32).dek">
+      <Objects>
+        <Object Name="midiclock"/>
+        <Object Name="rhythm"/>
+        <Object Name="textmorph"/>
+      </Objects>
+    </Package>
+  </Packages>
   <Packages Name="bela">
     <Package ID="YmVsYV8wLTIwMjYwMjE2XzIwMjYtMDItMTYgMTc6Mjc6MzRfZ2l1bGlvbW9ybw=="
              Author="giuliomoro" Timestamp="2026-02-16 17:27:34" Description="bela[v0-20260216].dek"
