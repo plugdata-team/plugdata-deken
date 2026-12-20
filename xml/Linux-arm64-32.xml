@@ -5288,9 +5288,9 @@
     </Package>
   </Packages>
   <Packages Name="else">
-    <Package ID="ZWxzZV8xLjAtMH5yYzE1LXByZXZpZXc3XzIwMjYtMTItMTcgMjE6MDQ6NDhfcG9ycmVz"
-             Author="porres" Timestamp="2026-12-17 21:04:48" Description="else[v1.0-0_rc15-preview7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek"
-             Version="1.0-0~rc15-preview7" URL="https://puredata.info/Members/porres/software/else/1.0-0_rc15-preview7/else[v1.0-0_rc15-preview7](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek">
+    <Package ID="ZWxzZV8xLjAtMH5yYzE1LXdpdGh+bGl2ZX5lbGVjdHJvbmljc350dXRvcmlhbF8yMDI2LTEyLTE5IDE3OjA3OjUzX3BvcnJlcw=="
+             Author="porres" Timestamp="2026-12-19 17:07:53" Description="else[v1.0-0_rc15-with_live_electronics_tutorial](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek"
+             Version="1.0-0~rc15-with~live~electronics~tutorial" URL="https://puredata.info/Members/porres/software/else/1.0-0_rc15-with_live_electronics_tutorial/else[v1.0-0_rc15-with_live_electronics_tutorial](Darwin-amd64-32)(Darwin-arm64-32)(Linux-amd64-32)(Linux-arm64-32)(Windows-amd64-32).dek">
       <Objects>
         <Object Name="above"/>
         <Object Name="above~"/>
@@ -5826,6 +5826,7 @@
         <Object Name="scale2cents"/>
         <Object Name="scale2freq"/>
         <Object Name="scales"/>
+        <Object Name="scales2"/>
         <Object Name="schmitt"/>
         <Object Name="schmitt~"/>
         <Object Name="scope3d~"/>
