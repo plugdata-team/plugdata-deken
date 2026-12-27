@@ -10437,8 +10437,8 @@
     </Package>
   </Packages>
   <Packages Name="shadylib">
-    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDowMjoxOF9zZWJmdW1hc3Rlcg=="
-             Author="sebfumaster" Timestamp="2026-12-26 00:02:18" Description="shadylib[v3.0.0](Linux-arm64-32)(Sources).dek"
+    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDoxNjoyM19zZWJmdW1hc3Rlcg=="
+             Author="sebfumaster" Timestamp="2026-12-26 00:16:23" Description="shadylib[v3.0.0](Linux-arm64-32)(Sources).dek"
              Version="3.0.0" URL="https://puredata.info/Members/sebfumaster/software/shadylib/3.0.0/shadylib[v3.0.0](Linux-arm64-32)(Sources).dek">
       <Objects>
         <Object Name="1-0switch"/>

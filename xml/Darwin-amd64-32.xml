@@ -32386,8 +32386,8 @@
     </Package>
   </Packages>
   <Packages Name="shadylib">
-    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDowMDo1Ml9zZWJmdW1hc3Rlcg=="
-             Author="sebfumaster" Timestamp="2026-12-26 00:00:52" Description="shadylib[v3.0.0](Darwin-amd64-32)(Darwin-arm64-32)(Sources).dek"
+    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDoxNTo0Ml9zZWJmdW1hc3Rlcg=="
+             Author="sebfumaster" Timestamp="2026-12-26 00:15:42" Description="shadylib[v3.0.0](Darwin-amd64-32)(Darwin-arm64-32)(Sources).dek"
              Version="3.0.0" URL="https://puredata.info/Members/sebfumaster/software/shadylib/3.0.0/shadylib[v3.0.0](Darwin-amd64-32)(Darwin-arm64-32)(Sources).dek">
       <Objects>
         <Object Name="1-0switch"/>

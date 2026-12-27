@@ -11561,8 +11561,8 @@
     </Package>
   </Packages>
   <Packages Name="shadylib">
-    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDowMjo1Nl9zZWJmdW1hc3Rlcg=="
-             Author="sebfumaster" Timestamp="2026-12-26 00:02:56" Description="shadylib[v3.0.0](Linux-armv7-32)(Sources).dek"
+    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDoxNjo0Nl9zZWJmdW1hc3Rlcg=="
+             Author="sebfumaster" Timestamp="2026-12-26 00:16:46" Description="shadylib[v3.0.0](Linux-armv7-32)(Sources).dek"
              Version="3.0.0" URL="https://puredata.info/Members/sebfumaster/software/shadylib/3.0.0/shadylib[v3.0.0](Linux-armv7-32)(Sources).dek">
       <Objects>
         <Object Name="1-0switch"/>

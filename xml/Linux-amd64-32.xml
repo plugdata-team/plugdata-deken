@@ -20755,8 +20755,8 @@
     </Package>
   </Packages>
   <Packages Name="shadylib">
-    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDowMToyOV9zZWJmdW1hc3Rlcg=="
-             Author="sebfumaster" Timestamp="2026-12-26 00:01:29" Description="shadylib[v3.0.0](Linux-amd64-32)(Sources).dek"
+    <Package ID="c2hhZHlsaWJfMy4wLjBfMjAyNi0xMi0yNiAwMDoxNjowM19zZWJmdW1hc3Rlcg=="
+             Author="sebfumaster" Timestamp="2026-12-26 00:16:03" Description="shadylib[v3.0.0](Linux-amd64-32)(Sources).dek"
              Version="3.0.0" URL="https://puredata.info/Members/sebfumaster/software/shadylib/3.0.0/shadylib[v3.0.0](Linux-amd64-32)(Sources).dek">
       <Objects>
         <Object Name="1-0switch"/>
