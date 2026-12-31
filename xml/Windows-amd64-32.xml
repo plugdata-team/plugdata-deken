@@ -22113,6 +22113,11 @@
     </Package>
   </Packages>
   <Packages Name="gramsci">
+    <Package ID="Z3JhbXNjaV8wLjEuMV8yMDI2LTEyLTMxIDEyOjIwOjEzX3plcGFkb3Zhbmk="
+             Author="zepadovani" Timestamp="2026-12-31 12:20:13" Description="gramsci[v0.1.1](Windows-amd64-32).dek"
+             Version="0.1.1" URL="https://puredata.info/Members/zepadovani/software/gramsci/0.1.1/gramsci[v0.1.1](Windows-amd64-32).dek">
+      <Objects/>
+    </Package>
     <Package ID="Z3JhbXNjaV8wLjEuMF8yMDI2LTEyLTIwIDEyOjQ0OjI5X3plcGFkb3Zhbmk="
              Author="zepadovani" Timestamp="2026-12-20 12:44:29" Description="gramsci[v0.1.0](Windows-amd64-32).dek"
              Version="0.1.0" URL="https://puredata.info/Members/zepadovani/software/gramsci/0.1.0/gramsci[v0.1.0](Windows-amd64-32).dek">
